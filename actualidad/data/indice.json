@@ -1,0 +1,36 @@
+{
+ "por_pagina": 9,
+ "categorias": [
+  "Derecho de Familia",
+  "Derecho Civil",
+  "Derecho Inmobiliario",
+  "Derecho Sucesorio",
+  "Comercial y Corporativo",
+  "Actualidad Jurídica General"
+ ],
+ "items": [
+  {
+   "slug": "corte-suprema-acoge-demanda-de-cese-gratuito-de-ocupacion-de-terreno",
+   "titulo": "Corte Suprema acoge demanda de cese gratuito de ocupación de terreno",
+   "categoria": "Derecho Inmobiliario",
+   "fecha": "2026-12-16",
+   "descripcion": null,
+   "fuente_nombre": "Poder Judicial",
+   "fuente_url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/151137",
+   "destacada": 0,
+   "propia": 0,
+   "imagen": {
+    "archivo": "ft-derecho-inmobi-001.webp",
+    "miniatura": "ft-derecho-inmobi-001-640.webp",
+    "alt": "Fotografía ilustrativa: Casa de San Enrique con Templeman, Cerro Alegre, Valparaíso 20201102 116",
+    "autor": "Carlos Figueroa Rojas",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Casa_de_San_Enrique_con_Templeman,_Cerro_Alegre,_Valpara%C3%ADso_20201102_116.jpg",
+    "procedencia": "Wikimedia Commons",
+    "ilustrativa": 1,
+    "propia": 0
+   }
+  }
+ ]
+}
