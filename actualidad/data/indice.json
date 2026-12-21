@@ -6,9 +6,137 @@
   "Derecho Inmobiliario",
   "Derecho Sucesorio",
   "Comercial y Corporativo",
+  "Derecho Penal",
+  "Derecho Tributario",
+  "Derecho Administrativo",
   "Actualidad Jurídica General"
  ],
  "items": [
+  {
+   "slug": "que-debes-saber-antes-de-constituir-una-spa-en-chile",
+   "titulo": "¿Qué debes saber antes de constituir una SpA en Chile?",
+   "categoria": "Comercial y Corporativo",
+   "fecha": "2026-12-21",
+   "descripcion": "Qué es una sociedad por acciones, qué debe decir su estatuto, qué plazos corren tras constituirla y qué trámites tributarios siguen. Una guía previa para emprendedores.",
+   "fuente_nombre": "Aubel Abogados",
+   "fuente_url": null,
+   "destacada": 0,
+   "propia": 1,
+   "imagen": {
+    "archivo": "ft-comercial-y-co-001.webp",
+    "miniatura": "ft-comercial-y-co-001-640.webp",
+    "alt": "Fotografía ilustrativa: Vista de Edificios (Sanhattan), Santiago A74200520240928",
+    "autor": "Rjcastillo",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Vista_de_Edificios_(Sanhattan),_Santiago_A74200520240928.jpg",
+    "procedencia": "Wikimedia Commons",
+    "ilustrativa": 1,
+    "propia": 0
+   },
+   "linea": "articulo",
+   "autor": "Aubel Abogados"
+  },
+  {
+   "slug": "posesion-efectiva-con-y-sin-testamento-como-se-tramita-en-chile",
+   "titulo": "Posesión efectiva con y sin testamento: cómo se tramita en Chile",
+   "categoria": "Derecho Sucesorio",
+   "fecha": "2026-12-21",
+   "descripcion": "Qué es la posesión efectiva, cuándo se tramita en el Registro Civil y cuándo en un tribunal, qué documentos se necesitan y por qué es clave para inscribir inmuebles.",
+   "fuente_nombre": "Aubel Abogados",
+   "fuente_url": null,
+   "destacada": 0,
+   "propia": 1,
+   "imagen": {
+    "archivo": "ft-derecho-suceso-010.webp",
+    "miniatura": "ft-derecho-suceso-010-640.webp",
+    "alt": "Fotografía ilustrativa: Casona Compañía, Santiago 20220619",
+    "autor": "Carlos Figueroa Rojas",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Casona_Compa%C3%B1%C3%ADa,_Santiago_20220619.jpg",
+    "procedencia": "Wikimedia Commons",
+    "ilustrativa": 1,
+    "propia": 0
+   },
+   "linea": "articulo",
+   "autor": "Aubel Abogados"
+  },
+  {
+   "slug": "como-recuperar-una-propiedad-ocupada-sin-autorizacion-vias-legales-en-chile",
+   "titulo": "¿Cómo recuperar una propiedad ocupada sin autorización? Vías legales en Chile",
+   "categoria": "Derecho Inmobiliario",
+   "fecha": "2026-12-21",
+   "descripcion": "Usurpación, desalojo, acción reivindicatoria y acciones posesorias: qué caminos existen para recuperar un inmueble ocupado y qué debes reunir antes de actuar.",
+   "fuente_nombre": "Aubel Abogados",
+   "fuente_url": null,
+   "destacada": 0,
+   "propia": 1,
+   "imagen": {
+    "archivo": "ft-derecho-inmobi-007.webp",
+    "miniatura": "ft-derecho-inmobi-007-640.webp",
+    "alt": "Fotografía ilustrativa: Casa en cerro Alegre, Valparaíso",
+    "autor": "Alexxxos",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Casa_en_cerro_Alegre,_Valpara%C3%ADso.jpg",
+    "procedencia": "Wikimedia Commons",
+    "ilustrativa": 1,
+    "propia": 0
+   },
+   "linea": "articulo",
+   "autor": "Aubel Abogados"
+  },
+  {
+   "slug": "que-hacer-cuando-alguien-te-debe-dinero-y-no-quiere-pagar",
+   "titulo": "¿Qué hacer cuando alguien te debe dinero y no quiere pagar?",
+   "categoria": "Derecho Civil",
+   "fecha": "2026-12-21",
+   "descripcion": "Ordena tu prueba, cobra por escrito y conoce las vías judiciales: juicio ejecutivo, preparación de la ejecución y juicio ordinario. Incluye plazos de prescripción.",
+   "fuente_nombre": "Aubel Abogados",
+   "fuente_url": null,
+   "destacada": 0,
+   "propia": 1,
+   "imagen": {
+    "archivo": "ft-derecho-civil-004.webp",
+    "miniatura": "ft-derecho-civil-004-640.webp",
+    "alt": "Fotografía ilustrativa: Edificio de los Tribunales de Justicia de Concepcion",
+    "autor": "Pablo Contreras H.",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Edificio_de_los_Tribunales_de_Justicia_de_Concepcion.JPG",
+    "procedencia": "Wikimedia Commons",
+    "ilustrativa": 1,
+    "propia": 0
+   },
+   "linea": "articulo",
+   "autor": "Aubel Abogados"
+  },
+  {
+   "slug": "como-solicitar-una-pension-de-alimentos-en-chile-guia-practica",
+   "titulo": "¿Cómo solicitar una pensión de alimentos en Chile? Guía práctica",
+   "categoria": "Derecho de Familia",
+   "fecha": "2026-12-21",
+   "descripcion": "Quién puede pedir alimentos, cómo funciona la mediación previa, cómo se presenta la demanda en el juzgado de familia y qué ocurre si la pensión no se paga.",
+   "fuente_nombre": "Aubel Abogados",
+   "fuente_url": null,
+   "destacada": 0,
+   "propia": 1,
+   "imagen": {
+    "archivo": "ft-derecho-de-fam-006.webp",
+    "miniatura": "ft-derecho-de-fam-006-640.webp",
+    "alt": "Fotografía ilustrativa: Atardecer Parque Bicentenario II",
+    "autor": "Rjcastillo",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "fuente_url": "https://commons.wikimedia.org/wiki/File:Atardecer_Parque_Bicentenario_II.jpg",
+    "procedencia": "Wikimedia Commons",
+    "ilustrativa": 1,
+    "propia": 0
+   },
+   "linea": "articulo",
+   "autor": "Aubel Abogados"
+  },
   {
    "slug": "corte-suprema-acoge-demanda-de-cese-gratuito-de-ocupacion-de-terreno",
    "titulo": "Corte Suprema acoge demanda de cese gratuito de ocupación de terreno",
@@ -30,7 +158,8 @@
     "procedencia": "Wikimedia Commons",
     "ilustrativa": 1,
     "propia": 0
-   }
+   },
+   "linea": "legislativa"
   }
  ]
 }

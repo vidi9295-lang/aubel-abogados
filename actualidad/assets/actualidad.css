@@ -36,6 +36,13 @@
 .act-card .ilus{position:absolute;left:10px;top:10px;background:rgba(20,33,61,.82);color:#fff;font:500 .7rem var(--sans);padding:4px 8px;border-radius:3px}
 .act-card.dest{border-top-color:var(--navy)}
 .act-card .sello{font:600 .68rem var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--navy);background:var(--gold-soft);padding:3px 8px;border-radius:3px;justify-self:start}
+.tipo{display:inline-block;font:600 .68rem/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:3px;justify-self:start}
+.tipo-leg{background:#e9ecf2;color:#34405a}.tipo-jur{background:var(--gold-soft);color:#4a3a14}.tipo-art{background:var(--navy);color:#fff}
+.art .secc{display:grid;gap:10px;max-width:68ch}.art .secc h2{font:600 1.35rem var(--serif);color:var(--navy)}
+.art .caja{border:1px solid var(--line);background:#fff;padding:14px 16px;font-size:.92rem;color:#34405a;display:grid;gap:6px;max-width:68ch}
+.art .refs{display:grid;gap:8px;max-width:68ch}.art .refs h2,.art .fuentes h2{font:600 1.15rem var(--serif);color:var(--navy)}
+.art .refs ul,.art .fuentes ul{margin:0;padding-left:1.1rem;display:grid;gap:6px;font-size:.93rem}.art .ok{color:#1f6b3a;font-weight:600}
+.act-otra{font-size:.92rem}
 .act-pag{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:34px}
 .act-pag button{min-width:44px;min-height:44px;border:1px solid #c7cdd8;background:#fff;border-radius:4px;font:600 .9rem var(--sans);color:var(--ink);cursor:pointer;padding:0 12px}
 .act-pag button[aria-current="page"]{background:var(--navy);border-color:var(--navy);color:#fff}
