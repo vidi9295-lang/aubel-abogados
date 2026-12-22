@@ -34,13 +34,42 @@
 .v-links{display:grid;gap:12px;margin:0;padding:0;list-style:none}.v-links a{font:600 1.12rem/1.35 var(--serif)}
 .v-fin{display:grid;gap:16px;max-width:68ch}.v-fin .btn{justify-self:start}
 @media(max-width:860px){.v-tarj,.v-calc,.v-exp{grid-template-columns:1fr}.v-tarj{gap:12px}.v-tarj>div{padding:16px 18px}.act .act-hero{padding-block:32px}}
+body section.sec.v-azul,body section#contacto.sec.v-azul{background:repeating-linear-gradient(115deg,rgba(176,141,87,.07) 0 1px,transparent 1px 46px),linear-gradient(160deg,#1d2d52,#14213d 70%);color:#d3d9e6;border:0}
+.v-azul h2{color:#fff}
+.u-tarj{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:32px}
+.u-tarj article{display:flex;flex-direction:column;gap:14px;padding:28px 26px;border:1px solid rgba(217,194,154,.28);border-radius:18px;background:rgba(255,255,255,.05)}
+.u-tarj h3{color:#fff;font:500 1rem/1.35 var(--sans)}
+.u-tarj b{display:block;font:600 2.6rem/1.1 var(--serif);color:var(--gold-soft);margin-bottom:4px}
+.u-tarj p{font-size:.97rem}
+.u-tarj button{margin-top:auto;align-self:flex-start;min-height:44px;padding:0 18px;border:1px solid var(--gold-soft);border-radius:999px;background:none;color:#fff;font:600 .88rem var(--sans);cursor:pointer}
+.u-tarj button:hover{background:var(--gold-soft);color:#14213d}
+.u-panel{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,48px);margin-top:20px;padding:clamp(22px,3.4vw,38px);border-radius:18px;background:#fff;color:var(--ink)}
+.u-graf,.u-tab{min-width:0}.u-graf{display:flex;flex-direction:column;gap:8px}
+.u-graf h3,.u-tab caption{font:600 1.4rem/1.2 var(--serif);color:var(--navy);text-align:left}
+.u-tab caption{padding-bottom:12px}
+.u-graf p{color:var(--muted);font-size:.95rem}
+#u-svg{position:relative;flex:1;min-height:280px;margin-top:10px}
+#u-svg svg{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+#u-svg text{font:500 12px var(--sans);fill:var(--muted)}#u-svg text.fu{font-weight:600;font-size:13px;fill:var(--navy)}
+.u-tip{position:absolute;pointer-events:none;transform:translate(-50%,-100%);padding:8px 12px;border-radius:8px;background:var(--navy);color:#fff;font-size:.82rem;line-height:1.35;white-space:nowrap;text-align:center}
+.u-tip strong{display:block;font-size:.98rem}
+.u-panel .v-tabla{max-width:none}
+.u-panel tr.hoy td{background:#edf1f8;font-weight:600;color:var(--navy)}
+.u-panel td small{display:block;font-size:.78rem;font-weight:500;color:var(--gold-ink)}
+#u-mas{display:none;min-height:44px;margin-top:12px;padding:0 18px;border:1px solid #aab1be;border-radius:999px;background:#fff;color:var(--navy);font:600 .88rem var(--sans);cursor:pointer}
+/* contacto */
+.v-azul .info .eyebrow,.v-azul .info dt{color:var(--gold-soft)}
+.v-azul .info h3,.v-azul .info a{color:#fff}
+.v-azul .info p,.v-azul .info dd,.v-azul .info .fine{color:#d3d9e6}
+.v-azul+footer,.v-azul~footer{border-top:1px solid rgba(217,194,154,.35)}
+@media(max-width:860px){.u-tarj,.u-panel{grid-template-columns:1fr}.u-tarj article{padding:24px 22px}#u-svg{flex:none;height:260px;min-height:0}.u-panel:not(.todo) tbody tr:nth-child(n+7){display:none}#u-mas{display:block}}
 </style></head><body class="act">
 <a class="skip" href="#main">Saltar al contenido</a><header class="bar"><div class="wrap"><a class="brand" href="/" aria-label="Aubel Abogados, inicio"><img src="/logo-completo.png" alt="Aubel Abogados, estudio jurídico" height="64"></a>
 <button class="tg" aria-expanded="false" aria-controls="nav" type="button">Menú</button>
 <nav id="nav" aria-label="Principal"><ul><li><a href="/#inicio">Inicio</a></li><li><a href="/#nosotros">Nosotros</a></li><li><a href="/#areas">Áreas de práctica</a></li><li><a href="/actualidad/">Actualidad jurídica</a></li><li><a href="/articulos/">Artículos</a></li><li><a href="/#contacto">Contacto</a></li></ul></nav></div></header>
 <main id="main">
 <section class="act-hero"><div class="wrap"><h1>UF, UTM y UTA de hoy</h1><p>Muchas pensiones, multas, impuestos y contratos se expresan en estas unidades. Revisa su valor y calcula a cuánto equivalen en pesos.</p></div></section>
-<section class="sec alt" style="padding-block:clamp(28px,4vw,44px)" aria-label="Valores vigentes"><div class="wrap"><div class="v-tarj">
+<section class="sec" style="padding-block:clamp(28px,4vw,44px) 0" aria-label="Valores vigentes"><div class="wrap"><div class="v-tarj">
 <div><h2>UF</h2><p class="v-num" id="uf"></p><p id="uf-p"></p></div><div><h2>UTM</h2><p class="v-num" id="utm"></p><p id="utm-p"></p></div><div><h2>UTA</h2><p class="v-num" id="uta"></p><p id="uta-p"></p></div></div>
 <p class="v-pie">Fuente: <a href="https://www.sii.cl/valores_y_fechas/" target="_blank" rel="noopener">Servicio de Impuestos Internos</a>. Datos actualizados el <span id="leido"></span>.</p></div></section>
 <section class="sec"><div class="wrap v-calc">
@@ -57,11 +86,17 @@
 <div class="v-res" id="sue-r" aria-live="polite"></div>
 <p class="fine" style="margin:0">Los otros casos especiales son la defraudación, el hurto o el robo contra el empleador en ejercicio del cargo, y las remuneraciones que el trabajador adeude a personas que trabajaron para él. Código del Trabajo, artículo 57.</p></form>
 </div></section>
-<section class="sec alt"><div class="wrap"><div class="v-exp">
-<div><h2 style="font-size:1.35rem">Qué es la UF</h2><p>La Unidad de Fomento cambia todos los días según la inflación. Se usa mucho en arriendos, créditos hipotecarios y compraventas.</p></div>
-<div><h2 style="font-size:1.35rem">Qué es la UTM</h2><p>La Unidad Tributaria Mensual tiene un valor distinto cada mes. Sirve como medida en impuestos y multas, y también se usa en pensiones de alimentos.</p></div>
-<div><h2 style="font-size:1.35rem">Qué es la UTA</h2><p>La Unidad Tributaria Anual equivale a 12 UTM. Para los impuestos del año se usa la UTM de su último mes. Para las sanciones tributarias, la vigente cuando se aplican (artículo 8 del Código Tributario).</p></div></div>
-<details class="v-det"><summary>Ver la UTM y la UTA de cada mes</summary><table class="v-tabla"><thead><tr><th scope="col">Mes</th><th scope="col">UTM</th><th scope="col">UTA</th></tr></thead><tbody id="meses"></tbody></table></details></div></section>
+<section class="sec v-azul" id="unidades"><div class="wrap">
+<h2>Para qué sirve cada unidad</h2>
+<div class="u-tarj">
+<article><h3><b>UF</b>Unidad de Fomento</h3><p>Cambia todos los días según la inflación. Se usa mucho en arriendos, créditos hipotecarios y compraventas.</p><button type="button" data-de="UF">Convertir UF a pesos</button></article>
+<article><h3><b>UTM</b>Unidad Tributaria Mensual</h3><p>Tiene un valor distinto cada mes. Sirve como medida en impuestos y multas, y también se usa en pensiones de alimentos.</p><button type="button" data-de="UTM">Convertir UTM a pesos</button></article>
+<article><h3><b>UTA</b>Unidad Tributaria Anual</h3><p>Equivale a 12 UTM. Para los impuestos del año se usa la UTM de su último mes. Para las sanciones tributarias, la vigente cuando se aplican (artículo 8 del Código Tributario).</p><button type="button" data-de="UTA">Convertir UTA a pesos</button></article>
+</div>
+<div class="u-panel">
+<div class="u-graf"><h3>La UTM mes a mes</h3><p id="u-var"></p><div id="u-svg"></div></div>
+<div class="u-tab"><table class="v-tabla"><caption>UTM y UTA de cada mes</caption><thead><tr><th scope="col">Mes</th><th scope="col">UTM</th><th scope="col">UTA</th></tr></thead><tbody id="meses"></tbody></table><button type="button" id="u-mas" aria-expanded="false">Ver todos los meses</button></div>
+</div></div></section>
 <section class="sec"><div class="wrap two"><div class="v-fin"><h2>Un cálculo no resuelve el caso</h2><p>Estos resultados son orientativos. Lo que corresponde pagar o embargar depende de la resolución, el contrato y las circunstancias de cada persona.</p><a class="btn navy" href="/#contacto">Solicitar una consulta</a></div>
 <div><h3 style="margin-bottom:16px">Para entender mejor tu situación</h3><ul class="v-links"><li><a href="/articulos/embargo-por-deudas-que-te-pueden-quitar-que-no-y-como-defenderte/">Embargo por deudas: qué te pueden quitar, qué no y cómo defenderte</a></li><li><a href="/articulos/no-me-pagan-la-pension-de-alimentos-que-puedes-pedir-en-el-tribunal/">No me pagan la pensión de alimentos: qué puedes pedir en el tribunal</a></li><li><a href="/articulos/que-es-la-citacion-del-sii-y-como-responderla-correctamente/">¿Qué es la citación del SII y cómo responderla correctamente?</a></li></ul></div></div></section>
 </main>
