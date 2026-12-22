@@ -1,0 +1,32 @@
+# Actualiza /valores/valores.json con los valores que publica el SII. Solo guarda si hay datos nuevos y pasan las revisiones.
+name: Valores legales (UF, UTM, UTA)
+on:
+  schedule:
+    - cron: '23 10 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: valores
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node .github/valores/leer_sii.mjs valores/valores.json
+      - name: Guardar si cambio
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- valores/valores.json; then echo "Sin datos nuevos"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Actualiza valores UF, UTM y UTA (SII)" -- valores/valores.json
+          git pull --rebase
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "La pagina usara la copia directa"
