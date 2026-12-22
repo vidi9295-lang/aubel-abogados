@@ -1,3 +1,5 @@
+/* Cloudflare Web Analytics: estadisticas de visitas sin cookies. Solo mide en el dominio real. */
+(function(){if(!/(^|\.)aubelabogados\.cl$/.test(location.hostname))return;var s=document.createElement('script');s.type='module';s.src='https://static.cloudflareinsights.com/beacon.min.js';s.setAttribute('data-cf-beacon','{"token": "327be6e38bc245718b70e1e64bda3d61"}');document.head.appendChild(s)})();
 (function(){
 var tg=document.querySelector('.tg'),nav=document.getElementById('nav');
 if(tg&&nav){tg.addEventListener('click',function(){var o=nav.classList.toggle('open');tg.setAttribute('aria-expanded',o)});
