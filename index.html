@@ -54,13 +54,36 @@
 @media(min-width:661px){#proceso .steps li:nth-child(3)::after{display:none}}
 @media(max-width:660px){#nosotros .n-lema{padding-bottom:128px}}
 #areas .areas:has(details[open]){align-items:flex-start}</style>
-</head><body>
-<a class="skip" href="#main">Saltar al contenido</a><header class="bar"><div class="wrap"><a class="brand" href="/" aria-label="Aubel Abogados, inicio"><img src="/logo-completo.png" alt="Aubel Abogados, estudio jurídico" height="64"></a>
+<style>
+/* martillo de la portada */
+.bar .brand img{aspect-ratio:240/225}
+.bar .brand{position:relative}
+.bar .brand .br-txt{display:none}
+.lv .bar .brand .br-txt{display:block;position:absolute;left:0;top:50%;transform:translateY(-50%);font:600 1.22rem/1.15 var(--serif);letter-spacing:.1em;color:var(--navy);white-space:nowrap}
+.br-txt i{font-style:normal}
+@media(max-width:359px){.lv .bar .brand .br-txt{font-size:1rem;letter-spacing:.06em}}
+@media(min-width:821px) and (max-width:1120px){.br-txt i{display:block}}
+@media(min-width:821px) and (max-width:960px){.lv .bar .brand .br-txt{font-size:.68rem;letter-spacing:.03em}}
+.emb{display:none}
+.lv .emb{display:block;position:fixed;left:0;top:0;z-index:21;box-shadow:0 22px 50px rgba(0,0,0,.45);transform-origin:0 0;will-change:transform;pointer-events:none;visibility:hidden}
+.hero .emb-sitio img{position:relative;display:block;width:100%;height:100%;box-shadow:0 22px 50px rgba(0,0,0,.5);animation:lv-entra .9s .35s ease both}
+.lv .bar:has(#nav.open)~.emb{display:none}
+@keyframes lv-entra{from{opacity:0}to{opacity:1}}
+.hero .emb-sitio{position:absolute;right:18px;top:-54px;width:90px;aspect-ratio:1673/1638;pointer-events:none}
+@media(max-width:599px){.hero .eyebrow{padding-right:112px}}
+@media(min-width:600px) and (max-width:979px){.hero .emb-sitio{top:-86px;width:100px}}
+@media(min-width:980px){
+.hero::after{display:none}
+.hero .emb-sitio{right:clamp(30px,4vw,64px);top:auto;bottom:34px;width:clamp(216px,20vw,262px)}
+.hero .emb-sitio::before{content:"";position:absolute;left:50%;top:50%;width:178%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1px solid rgba(201,165,95,.5);background:radial-gradient(circle,rgba(201,165,95,.24),rgba(201,165,95,.05) 62%,transparent 72%);box-shadow:0 0 0 34px rgba(201,165,95,.04),0 0 0 76px rgba(201,165,95,.028)}
+}
+</style></head><body>
+<a class="skip" href="#main">Saltar al contenido</a><header class="bar"><div class="wrap"><a class="brand" href="/" aria-label="Aubel Abogados, inicio"><img src="/logo-portada.webp" alt="Aubel Abogados, estudio jurídico" height="64"><span class="br-txt" aria-hidden="true"><i>AUBEL</i> <i>ABOGADOS</i></span></a>
 <button class="tg" aria-expanded="false" aria-controls="nav" type="button">Menú</button>
 <nav id="nav" aria-label="Principal"><ul>
 <li><a href="#inicio">Inicio</a></li><li><a href="#nosotros">Nosotros</a></li><li><a href="#areas">Áreas de práctica</a></li><li><a href="#actualidad">Actualidad jurídica</a></li><li><a href="/articulos/">Artículos</a></li><li><a href="#contacto">Contacto</a></li>
 <!-- Futuro: acceso privado para clientes (portal independiente del panel administrativo). No habilitado. -->
-</ul></nav></div></header>
+</ul></nav></div></header><img class="emb" src="/martillo-portada.webp" alt="" aria-hidden="true">
 <main id="main">
 <section class="hero" id="inicio"><div class="wrap">
 <span class="eyebrow" style="color:var(--gold-soft)">Estudio jurídico · Santiago, Chile</span>
@@ -69,7 +92,28 @@
 <p class="txt">Brindamos asesoría jurídica personalizada a personas, familias y empresas, con un enfoque orientado a la prevención de conflictos, la protección de sus derechos y la búsqueda de soluciones efectivas.</p>
 <p class="txt">Cada asunto requiere una estrategia particular. Por ello, abordamos las necesidades de nuestros clientes con responsabilidad, confidencialidad y compromiso.</p>
 <div class="btns"><a class="btn gold" href="#contacto">Solicitar asesoría jurídica</a><a class="btn line" href="#areas">Conocer nuestras áreas de práctica</a></div>
-</div></section>
+<div class="emb-sitio" aria-hidden="true"><img src="/martillo-portada.webp" alt=""></div></div></section><script>
+(function(){
+var logo=document.querySelector('.bar .brand img'),sitio=document.querySelector('.emb-sitio'),emb=document.querySelector('.emb'),txt=document.querySelector('.br-txt');if(!logo||!sitio||!emb||!txt||!emb.animate)return;
+var fijo=sitio.querySelector('img'),arriba=false,turno=0,listo=false;document.documentElement.classList.add('lv');
+function limpia(e){if(e.getAnimations)e.getAnimations().forEach(function(a){a.cancel()})}
+/* cambia la opacidad desde donde este, sin saltos */
+function funde(e,op,ms,espera){var de=getComputedStyle(e).opacity;limpia(e);e.style.opacity=op;if(ms)return e.animate([{opacity:de},{opacity:op}],{duration:ms,delay:espera||0,fill:'backwards',easing:'ease-in-out'})}
+function curva(t){var w=7.6;return(1-(1+w*t)*Math.exp(-w*t))/(1-(1+w)*Math.exp(-w))}
+/* el mismo vuelo en los dos sentidos, calculado al partir. Hacia la barra va fijo a la pantalla; hacia la portada va pegado a la pagina. Si se devuelve a medio camino, parte desde donde esta */
+function volar(sube){var n=++turno,r=sitio.getBoundingClientRect(),q=logo.getBoundingClientRect(),b={left:q.left+q.width*.2443,top:q.top+q.height*.0401,width:q.width*.5116},enVuelo=emb.style.visibility==='visible',A=enVuelo?emb.getBoundingClientRect():sube?r:b,B=sube?b:r,
+ox=sube?0:window.pageXOffset,oy=sube?0:window.pageYOffset,pr=r.height/r.width,op=sube&&!enVuelo?+getComputedStyle(fijo).opacity:1,ka=A.width/r.width,kb=B.width/r.width,ax=A.left+A.width/2,ay=A.top+A.width*pr/2,bx=B.left+B.width/2,by=B.top+B.width*pr/2,c=[],i,p,k,py;
+for(i=0;i<=48;i++){p=curva(i/48);k=ka*Math.pow(kb/ka,p);py=sube?1-Math.pow(1-p,1.35):Math.pow(p,1.35);c.push({transform:'translate('+(ox+ax+(bx-ax)*p-r.width*k/2)+'px,'+(oy+ay+(by-ay)*py-r.width*pr*k/2)+'px) scale('+k+')'})}
+limpia(emb);limpia(fijo);fijo.style.opacity=0;emb.style.position=sube?'fixed':'absolute';emb.style.width=r.width+'px';emb.style.height=r.height+'px';emb.style.visibility='visible';emb.style.transform=c[48].transform;
+var v=emb.animate(c,{duration:760});if(op<1)emb.animate([{opacity:op},{opacity:1}],{duration:160});
+if(sube){funde(txt,0,240,250);funde(logo,1,200,540)}else{funde(logo,0,130);funde(txt,1,240,170)}
+v.onfinish=function(){if(n!==turno)return;emb.style.visibility='hidden';if(!sube)fijo.style.opacity=1}}
+function mirar(){var r=sitio.getBoundingClientRect(),q=logo.getBoundingClientRect();if(!r.width||!q.width)return;var y=window.pageYOffset,d=r.top+y+r.height/2-(q.top+q.height*.31),sube=d*.3,va=arriba?y>Math.max(4,Math.min(d*.2,sube-30)):y>sube;
+if(va===arriba&&listo)return;arriba=va;
+if(!listo||va&&r.bottom<q.bottom){listo=true;turno++;emb.style.visibility='hidden';limpia(emb);if(va)funde(fijo,0);funde(txt,va?0:1);funde(logo,va?1:0);return}
+volar(va)}
+addEventListener('scroll',mirar,{passive:true});addEventListener('resize',mirar);addEventListener('load',mirar);addEventListener('pageshow',mirar);mirar()})();
+</script>
 <section class="sec g-guias" id="guias"><div class="wrap"><div class="head"><span class="eyebrow">Guías gratuitas</span><h2>¿Qué problema tienes?</h2><p>Elige tu situación y revisa tus derechos, los plazos y los documentos que conviene juntar.</p></div>
 <ul class="g-lista">
 <li><a href="/pension-de-alimentos/"><i><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.500" cy="7" r="3"/><circle cx="17" cy="10.500" r="2.200"/><path d="M3 20v-2a5.500 5.500 0 0 1 11 0v2M14.500 16a3.600 3.600 0 0 1 6 2.700V20"/></svg></i><strong>Pensión de alimentos</strong><span>Pedirla, cobrarla o cambiar el monto.</span><b>Ver guía</b></a></li>
