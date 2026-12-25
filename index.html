@@ -99,6 +99,8 @@ var fijo=sitio.querySelector('img'),arriba=false,turno=0,listo=false;document.do
 function limpia(e){if(e.getAnimations)e.getAnimations().forEach(function(a){a.cancel()})}
 /* cambia la opacidad desde donde este, sin saltos */
 function funde(e,op,ms,espera){var de=getComputedStyle(e).opacity;limpia(e);e.style.opacity=op;if(ms)return e.animate([{opacity:de},{opacity:op}],{duration:ms,delay:espera||0,fill:'backwards',easing:'ease-in-out'})}
+/* escondido no debe ocupar espacio: si quedara en su sitio viejo, ensancharia la pagina al girar el telefono */
+function guarda(){limpia(emb);emb.style.visibility='hidden';emb.style.position='fixed';emb.style.transform='none'}
 function curva(t){var w=7.6;return(1-(1+w*t)*Math.exp(-w*t))/(1-(1+w)*Math.exp(-w))}
 /* el mismo vuelo en los dos sentidos, calculado al partir. Hacia la barra va fijo a la pantalla; hacia la portada va pegado a la pagina. Si se devuelve a medio camino, parte desde donde esta */
 function volar(sube){var n=++turno,r=sitio.getBoundingClientRect(),q=logo.getBoundingClientRect(),b={left:q.left+q.width*.2443,top:q.top+q.height*.0401,width:q.width*.5116},enVuelo=emb.style.visibility==='visible',A=enVuelo?emb.getBoundingClientRect():sube?r:b,B=sube?b:r,
@@ -107,10 +109,10 @@ for(i=0;i<=48;i++){p=curva(i/48);k=ka*Math.pow(kb/ka,p);py=sube?1-Math.pow(1-p,1
 limpia(emb);limpia(fijo);fijo.style.opacity=0;emb.style.position=sube?'fixed':'absolute';emb.style.width=r.width+'px';emb.style.height=r.height+'px';emb.style.visibility='visible';emb.style.transform=c[48].transform;
 var v=emb.animate(c,{duration:760});if(op<1)emb.animate([{opacity:op},{opacity:1}],{duration:160});
 if(sube){funde(txt,0,240,250);funde(logo,1,200,540)}else{funde(logo,0,130);funde(txt,1,240,170)}
-v.onfinish=function(){if(n!==turno)return;emb.style.visibility='hidden';if(!sube)fijo.style.opacity=1}}
+v.onfinish=function(){if(n!==turno)return;guarda();if(!sube)fijo.style.opacity=1}}
 function mirar(){var r=sitio.getBoundingClientRect(),q=logo.getBoundingClientRect();if(!r.width||!q.width)return;var y=window.pageYOffset,d=r.top+y+r.height/2-(q.top+q.height*.31),sube=d*.3,va=arriba?y>Math.max(4,Math.min(d*.2,sube-30)):y>sube;
 if(va===arriba&&listo)return;arriba=va;
-if(!listo||va&&r.bottom<q.bottom){listo=true;turno++;emb.style.visibility='hidden';limpia(emb);if(va)funde(fijo,0);funde(txt,va?0:1);funde(logo,va?1:0);return}
+if(!listo||va&&r.bottom<q.bottom){listo=true;turno++;guarda();if(va)funde(fijo,0);funde(txt,va?0:1);funde(logo,va?1:0);return}
 volar(va)}
 addEventListener('scroll',mirar,{passive:true});addEventListener('resize',mirar);addEventListener('load',mirar);addEventListener('pageshow',mirar);mirar()})();
 </script>
